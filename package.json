@@ -1,0 +1,22 @@
+{
+  "name": "cloud-storage-simulation",
+  "version": "1.0.0",
+  "description": "Cloud Storage Virtual Node Simulation",
+  "main": "main.js",
+  "scripts": {
+    "start": "node main.js",
+    "simulate": "node main.js"
+  },
+  "keywords": [
+    "cloud",
+    "storage",
+    "simulation",
+    "virtual-node",
+    "network"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
